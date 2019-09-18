@@ -1,1 +1,1 @@
-Welcome to the SOEN_6441 wiki!
+- [Code Convention](https://github.com/san089/SOEN_6441/wiki/Risk-Project-Code-Convention)
